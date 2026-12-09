@@ -1,6 +1,6 @@
 # Hi 👋, I'm Priti Maurya
 
-<h3 align="center">Full Stack Developer | MERN Stack | Backend Engineering | Generative AI | Agentic AI</h3>
+<h3 align="center">Full Stack Developer | Backend Engineering | Generative AI | Agentic AI | Microservices</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/priti-maurya16/">
@@ -22,10 +22,10 @@
 ## 👩‍💻 About Me
 
 - 🚀 Full Stack Developer with **4+ years of software development experience**, progressing from Intern → Associate → Software Developer.
-- 🏗️ Experienced in building scalable SaaS applications, microservices architectures, and RESTful APIs.
-- 🤖 Exploring **Generative AI, Agentic AI, LLMs, RAG pipelines, and AI-powered applications**.
-- 🧠 Hands-on experience integrating AI models, building AI agents, tool calling, document processing, and vector search.
-- ☁️ Experienced with **AWS** (S3, EC2, Lambda, Elastic Beanstalk, IAM/STS), Azure Blob Storage, and GCP.
+- 🏗️ Experienced in building scalable SaaS applications, microservices architectures, and production-ready REST APIs.
+- 🤖 Working with **Generative AI, Agentic AI, LLMs, RAG pipelines, and AI-powered applications**.
+- 🧠 Experienced in AI model integration, AI agents, tool calling, document processing, embeddings, and vector search.
+- ☁️ Hands-on experience with **AWS** (S3, EC2, Lambda, Elastic Beanstalk, IAM/STS), Azure Blob Storage, and GCP.
 - 🔐 Strong experience in JWT authentication, RBAC, multi-tenant access control, and session management.
 - 🐳 Experienced with Docker, Redis, CI/CD pipelines, Nginx, and PM2.
 - 🎓 MCA Graduate — Institute of Engineering and Technology, Lucknow.
@@ -46,7 +46,7 @@
   <img src="https://skillicons.dev/icons?i=nodejs,express,php,mongodb,mysql,redis" />
 </p>
 
-**AI & Generative AI**
+**AI, Generative AI & Agentic AI**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python" />
@@ -54,12 +54,11 @@
 
 - Generative AI & LLM Integration
 - Agentic AI & Multi-Agent Systems
-- RAG (Retrieval-Augmented Generation)
+- Retrieval-Augmented Generation (RAG)
 - AI Agents & Tool Calling
 - Prompt Engineering
 - LangChain & LangGraph
-- OpenAI API & Google Gemini API
-- Groq API
+- OpenAI API, Google Gemini API & Groq
 - Embeddings & Semantic Search
 - Vector Databases (Qdrant)
 - Document Processing & AI-powered Search
@@ -79,10 +78,10 @@
 | Frontend | React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap, Chakra UI, Material UI |
 | Backend | Node.js, Express.js, PHP, REST APIs, SOAP APIs |
 | Programming | JavaScript, Python, PHP |
-| AI & GenAI | Generative AI, Agentic AI, LLMs, Prompt Engineering, OpenAI, Gemini, Groq |
-| AI Frameworks | LangChain, LangGraph, AI Agents, Tool Calling, Multi-Agent Systems |
-| RAG & Vector Search | RAG, Embeddings, Semantic Search, Qdrant, Vector Databases |
-| Databases | MongoDB, MySQL, Redis, PostgreSQL |
+| Generative AI | LLMs, OpenAI, Gemini, Groq, Prompt Engineering |
+| Agentic AI | AI Agents, Multi-Agent Systems, LangChain, LangGraph, Tool Calling |
+| RAG & Vector Search | RAG, Embeddings, Chunking, Semantic Search, Qdrant, Vector Databases |
+| Databases | MongoDB, MySQL, PostgreSQL, Redis |
 | Architecture | Microservices, MVC, Multi-tenant SaaS, Event-Driven Architecture, API Gateway |
 | Authentication | JWT, OAuth 2.0, RBAC, Refresh Tokens, Session Management |
 | Cloud | AWS (S3, EC2, Lambda, Elastic Beanstalk, IAM/STS), Azure Blob Storage, GCP |
@@ -93,78 +92,112 @@
 
 ## 🏗️ Featured Projects
 
-### 🤖 [AI-Powered HR Outreach Automation](YOUR_HR_OUTREACH_REPO_URL) — AI Automation Platform
+### 🤖 1. AI-Powered HR Outreach Automation Platform
 
-`MERN Stack` `OpenAI` `Gemini` `Gmail API` `OAuth 2.0` `Redis` `BullMQ`
+**[Repository](YOUR_HR_OUTREACH_REPO_URL)**
 
-- Developed an AI-powered HR outreach platform to automate recruiter contact extraction and personalized email campaigns.
-- Implemented document parsing to extract recruiter information from uploaded documents.
-- Integrated OpenAI and Gemini APIs for context-aware, role-specific email generation.
-- Built multi-profile resume management and AI-powered email personalization.
-- Integrated Gmail API with OAuth 2.0 for secure email authorization and delivery.
-- Implemented Redis and BullMQ for background job processing, campaign scheduling, retries, and email status tracking.
-- Added human approval workflows before sending personalized emails.
+`MERN Stack` `Generative AI` `OpenAI` `Gemini` `Gmail API` `OAuth 2.0` `Redis` `BullMQ`
 
-### 🧠 [Multi-Agent AI Platform](YOUR_MULTI_AGENT_REPO_URL) — Agentic AI Application
+An intelligent recruitment outreach platform that automates recruiter discovery, contact extraction, personalized email generation, and campaign management.
+
+- Developed document-processing workflows to extract recruiter names, email addresses, and company information from uploaded documents.
+- Integrated OpenAI and Google Gemini APIs for context-aware, role-specific email generation using candidate profiles and resumes.
+- Implemented multi-profile resume management to support multiple professional identities and job applications.
+- Integrated Gmail API with OAuth 2.0 for secure Google account authorization and email delivery.
+- Designed asynchronous email processing using Redis and BullMQ for background execution and campaign scheduling.
+- Implemented retry mechanisms, failure handling, and email status tracking for reliable delivery workflows.
+- Built human-in-the-loop approval workflows to review and approve AI-generated emails before sending.
+- Developed campaign management to monitor pending, processing, sent, and failed emails.
+
+**Key Concepts:** AI Automation, LLM Integration, Document Intelligence, OAuth 2.0, Background Jobs, Asynchronous Processing, Fault Tolerance.
+
+### 🧠 2. Multi-Agent AI SaaS Platform
+
+**[Repository](YOUR_MULTI_AGENT_REPO_URL)**
 
 `MERN Stack` `Python` `LangChain` `LangGraph` `LLMs` `RAG` `Qdrant` `Microservices`
 
-- Building a multi-agent AI platform integrating Generative AI and Agentic AI capabilities.
-- Implemented specialized AI agents for chat, web search, PDF generation, and presentation generation.
-- Integrated Tavily search for real-time information retrieval and tool calling.
-- Implemented RAG pipelines with document chunking, embeddings, and Qdrant vector storage.
-- Integrated LLM providers with fallback mechanisms for improved reliability.
-- Designed microservices architecture with an API Gateway for authentication, request routing, and rate limiting.
+A multi-agent AI platform designed to orchestrate intelligent workflows using specialized AI agents, LLMs, external tools, and vector search.
+
+- Designed a microservices architecture with an API Gateway for authentication, request routing, and rate limiting.
+- Developed specialized AI agents for conversational chat, web search, PDF generation, and presentation generation.
+- Integrated LangChain and LangGraph for agent orchestration, tool calling, and multi-step AI workflows.
+- Implemented Retrieval-Augmented Generation (RAG) using document parsing, text chunking, embeddings, and Qdrant vector storage.
+- Integrated Tavily for web search and external information retrieval.
+- Implemented multiple LLM providers, including Gemini and Groq, with fallback mechanisms.
 - Integrated Monaco Editor with code generation and live HTML, CSS, and JavaScript previews.
-- Implemented Razorpay payment integration with fault-tolerant workflows.
+- Integrated Razorpay payment processing with error handling, fallback, and circuit-breaker mechanisms.
 
-### 📝 [Blogify](https://github.com/priti16011996/Blogify) — Full Stack Blogging Platform
+**Key Concepts:** Agentic AI, Multi-Agent Systems, LLM Orchestration, RAG Pipelines, Vector Databases, Microservices, API Gateway, Fault Tolerance.
 
-`Node.js` `Express.js` `React.js` `MongoDB` `Redis` `Cloudinary` `AWS`
+### 🔐 3. SecureAuth API – Authentication & Email Service
 
-- Implemented JWT authentication, RBAC, protected routes, and authorization middleware.
-- Integrated Redis caching to improve content retrieval performance.
-- Deployed on AWS Elastic Beanstalk.
-
-### 🏡 [HomeStay Listing App](https://github.com/priti16011996/HomeStay) — Accommodation Platform
-
-`Node.js` `Express.js` `MongoDB` `EJS` `Bootstrap` `Cloudinary` `Geoapify`
-
-- Developed an accommodation platform using MVC architecture.
-- Implemented location-based search and interactive map integration.
-- Integrated Cloudinary for optimized image management.
-- Deployed on Render.
-
-### 📈 [Zerodha Clone](https://github.com/priti16011996/zerodha-clone) — Stock Trading Platform
-
-`React.js` `Node.js` `Express.js` `MongoDB`
-
-- Developed portfolio management, holdings, watchlists, and order tracking dashboards.
-- Built REST APIs for stock data retrieval and order processing.
-
-### 💬 [Talk-A-Tive](https://github.com/priti16011996/MERN-Chat-App) — Real-Time Chat Application
-
-`MongoDB` `Express.js` `React.js` `Node.js` `Socket.IO` `Chakra UI`
-
-- Implemented one-to-one and group messaging with real-time communication.
-- Added typing indicators, read receipts, image sharing, and emoji support.
-
-### 🔐 [SecureAuth API](https://github.com/priti16011996/EmailSend) — Authentication & Email Service
+**[Repository](https://github.com/priti16011996/EmailSend)**
 
 `Node.js` `Express.js` `MongoDB` `Redis` `BullMQ` `JWT`
 
-- Developed authentication APIs with email OTP verification and JWT authorization.
+A secure authentication backend with asynchronous email delivery and account protection mechanisms.
+
+- Developed authentication APIs with email OTP verification and JWT-based authorization.
 - Implemented secure password and OTP hashing, MongoDB TTL indexes, and OTP expiration.
-- Built account lockout mechanisms to prevent brute-force attacks.
-- Integrated Redis and BullMQ for asynchronous email processing with retry mechanisms and exponential backoff.
-- Implemented OTP resend cooldowns and API rate limiting.
+- Built account lockout functionality to protect against brute-force attacks.
+- Integrated Redis and BullMQ for asynchronous email processing.
+- Implemented retry mechanisms with exponential backoff for failed background jobs.
+- Added OTP resend cooldowns, login attempt tracking, and API rate limiting.
+- Followed Controller-Service-Model architecture and REST API best practices.
+
+**Key Concepts:** Authentication, Security, Background Processing, Redis Queues, Retry Strategies, API Design.
+
+### 📝 4. Blogify – Full Stack Blogging Platform
+
+**[Repository](https://github.com/priti16011996/Blogify)**
+
+`React.js` `Node.js` `Express.js` `MongoDB` `Redis` `Cloudinary` `AWS`
+
+- Developed a full-stack blogging platform using MERN architecture.
+- Implemented JWT authentication, RBAC, protected routes, and authorization middleware.
+- Integrated Redis caching to improve content retrieval performance.
+- Integrated Cloudinary for image management.
+- Deployed the application using AWS Elastic Beanstalk.
+
+### 🏡 5. HomeStay – Location-Based Accommodation Platform
+
+**[Repository](https://github.com/priti16011996/HomeStay)**
+
+`Node.js` `Express.js` `MongoDB` `EJS` `Bootstrap` `Cloudinary` `Geoapify`
+
+- Built an accommodation listing platform following MVC architecture.
+- Implemented location-based property search and interactive map integration.
+- Integrated Cloudinary for optimized image delivery.
+- Developed REST APIs and responsive user interfaces.
+- Deployed using Render.
+
+### 📈 6. Zerodha Clone – Stock Trading Platform
+
+**[Repository](https://github.com/priti16011996/zerodha-clone)**
+
+`React.js` `Node.js` `Express.js` `MongoDB`
+
+- Developed dashboards for portfolio management, holdings, watchlists, and order tracking.
+- Designed REST APIs for stock data retrieval and order management.
+- Implemented frontend and backend integration for trading workflows.
+
+### 💬 7. Talk-A-Tive – Real-Time Chat Application
+
+**[Repository](https://github.com/priti16011996/MERN-Chat-App)**
+
+`MongoDB` `Express.js` `React.js` `Node.js` `Socket.IO` `Chakra UI`
+
+- Developed real-time one-to-one and group messaging.
+- Implemented Socket.IO for bidirectional communication.
+- Added typing indicators, read receipts, image sharing, and emoji support.
 
 ---
 
 ## 🏆 Achievements
 
 - 🚀 Promoted from **Intern → Associate → Software Developer** within four years.
-- 🐛 Resolved 100+ production issues through debugging and root-cause analysis.
+- 🐛 Resolved **100+ production issues** through systematic debugging and root-cause analysis.
 - 🏗️ Architected a multi-tenant SaaS Compliance Detection platform using JWT, RBAC, Docker, and CI/CD.
 - 👥 Contributed to technical hiring, developer onboarding, and mentorship.
 - ⚙️ Worked on PHP and Apache upgrade initiatives to improve application stability.
