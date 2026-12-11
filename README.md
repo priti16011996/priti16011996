@@ -48,10 +48,6 @@
 
 **AI, Generative AI & Agentic AI**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
 - Generative AI & LLM Integration
 - Agentic AI & Multi-Agent Systems
 - Retrieval-Augmented Generation (RAG)
