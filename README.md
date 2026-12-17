@@ -107,11 +107,11 @@ An intelligent recruitment outreach platform that automates recruiter discovery,
 
 **Key Concepts:** AI Automation, LLM Integration, Document Intelligence, OAuth 2.0, Background Jobs, Asynchronous Processing, Fault Tolerance.
 
-### 🧠 2. Multi-Agent AI SaaS Platform
+### 🧠 2. Multi-Agent AI SaaS Platform (Cortext AI)
 
-**[Repository](YOUR_MULTI_AGENT_REPO_URL)**
+**[Repository]([YOUR_MULTI_AGENT_REPO_URL](https://github.com/priti16011996/Cortext-AI))**
 
-`MERN Stack` `Python` `LangChain` `LangGraph` `LLMs` `RAG` `Qdrant` `Microservices`
+`MERN Stack` `Javascript` `Ty[escript` `LangChain` `LangGraph` `LLMs` `RAG` `Qdrant` `Microservices`
 
 A multi-agent AI platform designed to orchestrate intelligent workflows using specialized AI agents, LLMs, external tools, and vector search.
 
@@ -126,25 +126,7 @@ A multi-agent AI platform designed to orchestrate intelligent workflows using sp
 
 **Key Concepts:** Agentic AI, Multi-Agent Systems, LLM Orchestration, RAG Pipelines, Vector Databases, Microservices, API Gateway, Fault Tolerance.
 
-### 🔐 3. SecureAuth API – Authentication & Email Service
-
-**[Repository](https://github.com/priti16011996/EmailSend)**
-
-`Node.js` `Express.js` `MongoDB` `Redis` `BullMQ` `JWT`
-
-A secure authentication backend with asynchronous email delivery and account protection mechanisms.
-
-- Developed authentication APIs with email OTP verification and JWT-based authorization.
-- Implemented secure password and OTP hashing, MongoDB TTL indexes, and OTP expiration.
-- Built account lockout functionality to protect against brute-force attacks.
-- Integrated Redis and BullMQ for asynchronous email processing.
-- Implemented retry mechanisms with exponential backoff for failed background jobs.
-- Added OTP resend cooldowns, login attempt tracking, and API rate limiting.
-- Followed Controller-Service-Model architecture and REST API best practices.
-
-**Key Concepts:** Authentication, Security, Background Processing, Redis Queues, Retry Strategies, API Design.
-
-### 📝 4. Blogify – Full Stack Blogging Platform
+### 📝 3. Blogify – Full Stack Blogging Platform
 
 **[Repository](https://github.com/priti16011996/Blogify)**
 
@@ -156,7 +138,7 @@ A secure authentication backend with asynchronous email delivery and account pro
 - Integrated Cloudinary for image management.
 - Deployed the application using AWS Elastic Beanstalk.
 
-### 🏡 5. HomeStay – Location-Based Accommodation Platform
+### 🏡 4. HomeStay – Location-Based Accommodation Platform
 
 **[Repository](https://github.com/priti16011996/HomeStay)**
 
@@ -167,16 +149,6 @@ A secure authentication backend with asynchronous email delivery and account pro
 - Integrated Cloudinary for optimized image delivery.
 - Developed REST APIs and responsive user interfaces.
 - Deployed using Render.
-
-### 📈 6. Zerodha Clone – Stock Trading Platform
-
-**[Repository](https://github.com/priti16011996/zerodha-clone)**
-
-`React.js` `Node.js` `Express.js` `MongoDB`
-
-- Developed dashboards for portfolio management, holdings, watchlists, and order tracking.
-- Designed REST APIs for stock data retrieval and order management.
-- Implemented frontend and backend integration for trading workflows.
 
 ### 💬 7. Talk-A-Tive – Real-Time Chat Application
 
